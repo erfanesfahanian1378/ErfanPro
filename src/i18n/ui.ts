@@ -22,9 +22,9 @@ export const UI = {
     viewCv: 'View my CV',
     email: 'Email',
     bio: [
-      "I'm a software engineer with production experience since 2019. Right now I'm a back-end engineer at <strong>MotorK</strong> in Milan, on Leadspark, its automotive lead-management product: I build the PHP and Python services behind its CRM integrations with European dealer groups, own the web-scraping and RPA automation stack, and keep it fast and observable with Redis, Kubernetes and Grafana.",
-      "Most of my work has been TypeScript and Node.js on the server, React or React Native on the client, and PostgreSQL, MongoDB and Redis underneath, with Go, Python and PHP where they fit. I also design systems for load, with Kafka, Redis and load balancers, and I'm happy being the engineer other teams depend on.",
-      'I finished my MSc in Computer Science in July 2026. At university I also get to build games and AI projects, and in my own time I build my own products, like Quaderno, Kelid and macsmartcleaner.',
+      "I'm a backend-focused software engineer at <strong>MotorK</strong> in Milan. I'm designing and building an internal automation platform in Python, and I build the PHP services and REST APIs that connect MotorK's automotive software to external CRM systems.",
+      'Before that I built Go microservices and AI agents at Worm, a remote heart monitoring platform at Zistel, and the front end of a car sales platform at Iranian Khodro. I like work where I can design a system, build it and deploy it myself.',
+      'I finished my MSc in Computer Science in July 2026. At university I also got to build games and AI projects, and in my own time I build my own products, like Quaderno, Kelid and macsmartcleaner.',
     ],
     contact: 'Want to work together or just say hello? Email me at {email} or send me a message on {linkedin}.',
     sections: {
@@ -91,8 +91,8 @@ export const UI = {
     viewCv: 'Guarda il mio CV',
     email: 'Email',
     bio: [
-      'Sono uno sviluppatore software con esperienza in produzione dal 2019. Oggi sono back-end engineer in <strong>MotorK</strong> a Milano, su Leadspark, il prodotto di lead management per il settore automotive: sviluppo i servizi PHP e Python alla base delle integrazioni CRM con i gruppi di concessionari europei, gestisco lo stack di web scraping e automazione RPA e lo mantengo veloce e monitorato con Redis, Kubernetes e Grafana.',
-      'Ho lavorato soprattutto con TypeScript e Node.js lato server, React o React Native lato client, e PostgreSQL, MongoDB e Redis come base dati, usando Go, Python e PHP dove servono. Progetto anche sistemi pensati per reggere il carico, con Kafka, Redis e load balancer, e mi piace essere la persona su cui gli altri team possono contare.',
+      'Sono un software engineer specializzato nel back end e lavoro in <strong>MotorK</strong> a Milano. Progetto e sviluppo una piattaforma interna di automazione in Python e realizzo i servizi PHP e le API REST che collegano il software automotive di MotorK a sistemi CRM esterni.',
+      'Prima ho sviluppato microservizi in Go e agenti IA in Worm, una piattaforma di monitoraggio cardiaco a distanza in Zistel e il front end di una piattaforma di vendita auto in Iranian Khodro. Mi piacciono i lavori in cui posso progettare un sistema, svilupparlo e metterlo in produzione.',
       "Ho conseguito la laurea magistrale in Informatica a luglio 2026. All'università ho sviluppato anche giochi e progetti di intelligenza artificiale, e nel tempo libero creo prodotti miei, come Quaderno, Kelid e macsmartcleaner.",
     ],
     contact:
@@ -162,8 +162,8 @@ export const UI = {
     viewCv: 'مشاهدهٔ رزومه',
     email: 'ایمیل',
     bio: [
-      'مهندس نرم‌افزار هستم و از سال ۲۰۱۹ روی سیستم‌های عملیاتی کار کرده‌ام. الان مهندس بک‌اند در <strong>MotorK</strong> در میلان هستم و روی Leadspark، محصول مدیریت سرنخ‌های فروش در صنعت خودرو، کار می‌کنم: سرویس‌های PHP و Python پشت یکپارچه‌سازی CRM با گروه‌های نمایندگی خودرو در اروپا را می‌سازم، مسئول زیرساخت وب‌اسکرپینگ و اتوماسیون RPA هستم و با Redis، Kubernetes و Grafana آن را سریع و قابل‌پایش نگه می‌دارم.',
-      'بیشتر کارم با TypeScript و Node.js در سمت سرور، React یا React Native در سمت کاربر، و PostgreSQL، MongoDB و Redis در لایهٔ داده بوده است و هر جا لازم بوده از Go، Python و PHP هم استفاده کرده‌ام. سیستم‌هایی طراحی می‌کنم که زیر بار سنگین پایدار بمانند، با Kafka، Redis و load balancerها، و دوست دارم مهندسی باشم که تیم‌های دیگر به او تکیه می‌کنند.',
+      'مهندس نرم‌افزار با تمرکز بر بک‌اند هستم و در <strong>MotorK</strong> در میلان کار می‌کنم. یک پلتفرم داخلی اتوماسیون با Python طراحی می‌کنم و می‌سازم، و سرویس‌های PHP و REST APIهایی را توسعه می‌دهم که نرم‌افزار خودرویی MotorK را به CRMهای بیرونی وصل می‌کنند.',
+      'پیش از این در Worm میکروسرویس‌های Go و ایجنت‌های هوش مصنوعی، در Zistel یک پلتفرم پایش قلب از راه دور، و در ایرانیان خودرو فرانت‌اند یک پلتفرم فروش خودرو ساخته‌ام. کاری را دوست دارم که بتوانم سیستم را خودم طراحی کنم، بسازم و مستقر کنم.',
       'کارشناسی ارشد علوم کامپیوتر را در ژوئیهٔ ۲۰۲۶ تمام کردم. در دانشگاه روی بازی‌سازی و پروژه‌های هوش مصنوعی هم کار کرده‌ام و در وقت آزادم محصولات خودم را می‌سازم، مثل Quaderno، Kelid و macsmartcleaner.',
     ],
     contact: 'برای همکاری یا فقط یک سلام، به {email} ایمیل بزنید یا در {linkedin} پیام بدهید.',
