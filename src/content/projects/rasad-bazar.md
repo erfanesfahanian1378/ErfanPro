@@ -5,12 +5,12 @@ summary:
   it: Una piattaforma di analisi per la Borsa di Teheran che trasformava i canali di segnali di Telegram in raccomandazioni di acquisto e vendita.
   fa: پلتفرم تحلیل بورس تهران که سیگنال‌های کانال‌های تلگرامی را به پیشنهاد خرید و فروش تبدیل می‌کرد.
 kind: work
-period: 2019 – 2021
+period: 2020 – 2021
 date: 2021-05-01
 role:
-  en: System Architect & Back-end Engineer · Meghyas
-  it: System Architect e Back-end Engineer · Meghyas
-  fa: معمار سیستم و مهندس بک‌اند · Meghyas
+  en: Back End Developer · Meghyas
+  it: Sviluppatore Back-end · Meghyas
+  fa: توسعه‌دهندهٔ بک‌اند · Meghyas
 tags: [Telegram bots, Sentiment analysis, Kafka, RabbitMQ, Kong]
 highlights:
 - en: Designed the architecture to handle 10,000 users at the same time.
